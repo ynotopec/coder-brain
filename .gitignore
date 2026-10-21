@@ -8,3 +8,11 @@ coverage/
 .DS_Store
 .buffer-system/
 test-results/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+.pytest_cache/
