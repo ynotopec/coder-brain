@@ -8,3 +8,5 @@ coverage/
 .DS_Store
 .buffer-system/
 test-results/
+__pycache__/
+*.pyc
